@@ -2,6 +2,8 @@
 
 ## Ready notes (read these first)
 
+**Exam notes (all 5 modules, 40 priority questions, 23 pages):** [NoSQL_Exam_Notes.pdf](ready-notes/NoSQL_Exam_Notes.pdf)
+
 | Module | Topics | Ready notes |
 |---|---|---|
 | 1 | NoSQL intro, column stores, HBase, MongoDB internals, Memcached/Redis, Dynamo | [NoSQL-M1.md](ready-notes/NoSQL-M1.md) |
